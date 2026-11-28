@@ -1,16 +1,38 @@
-## Hi there 👋
+# Kess Blanco
 
-<!--
-**callmekessblanco/callmekessblanco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & Chief Architect of GRANTHANA**
 
-Here are some ideas to get you started:
+Building narrative games and designing AI systems for NPC autonomy and emergent storytelling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## GRANTHANA
+
+An AI-driven narrative game built around autonomous characters, persistent worlds, meaningful choices and lasting consequences.
+
+*Every choice becomes a thread.*  
+*Every bond, a knot.*  
+*The world moves on. Consequences remain.*  
+*The story is woven, not written.*
+
+---
+
+## Areas of Focus
+
+- AI Systems Architecture
+- Autonomous Agents & NPC Behaviour
+- Emergent Storytelling
+- Persistent World Simulation
+- Game Systems Design
+- Content & Knowledge Architecture
+- Human–AI Development Workflows
+
+---
+
+## Currently Building
+
+**PERSONA Engine**
+
+A custom narrative engine designed to support autonomous characters, dynamic world states and consequence-driven storytelling.
+
+*Independent project · In active development*
