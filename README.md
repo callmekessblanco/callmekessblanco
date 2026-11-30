@@ -46,7 +46,37 @@ An independent narrative game and AI research initiative exploring autonomous ch
 
 ## Research & Publications
 
-### Research Publication No. 001
+Independent research conducted within the GRANTHANA R&D programme.
+
+### Research Publication No. 002 — AI Systems Architecture
+
+**How One Stubborn General Made Me Build an Entire World**
+
+*The Evolution of GRANTHANA’s Architecture:
+From a Fictional Character to a Hybrid Multi-Agent System*
+
+A research and engineering case study tracing the evolution of GRANTHANA from character-driven roleplay experiments to a hybrid architecture that separates subjective AI decisions from authoritative world state and action resolution.
+
+The study examines persistent state, character agency, entity graphs, individual knowledge, and domain-owned execution.
+
+**Research corpus**
+
+| Metric | Value |
+| --- | ---: |
+| Roleplay branches | 112 |
+| Distinct story premises | 104 |
+| Retained text messages | 23,873 |
+| Words before deduplication | 2,867,048 |
+
+**Author:** Kseniia Elkina  
+**Publication type:** Preprint · Version 1.0  
+**DOI:** [10.5281/zenodo.24683339](https://doi.org/10.5281/zenodo.24683339)
+
+[Read the publication on Zenodo](https://zenodo.org/records/24683339)
+
+---
+
+### Research Publication No. 001 — Character-Mediated Consultation
 
 **New Neighbors: Consulting Fictional Characters to Design Antagonists**
 
@@ -54,18 +84,25 @@ An independent narrative game and AI research initiative exploring autonomous ch
 
 An exploratory study investigating the use of structured fictional character profiles as reusable perspectives in LLM-mediated consultation and creative research.
 
-| | |
-| --- | --- |
-| Author | Kseniia Elkina |
-| Affiliation | Independent Researcher · GRANTHANA |
-| Published | 29 November 2026 |
-| Publication type | Preprint |
-| Languages | English / Russian |
-| License | CC BY 4.0 |
+**Author:** Kseniia Elkina  
+**Published:** 29 November 2026  
+**Publication type:** Preprint  
+**DOI:** [10.5281/zenodo.24651107](https://doi.org/10.5281/zenodo.24651107)
 
 [Read the publication on Zenodo](https://zenodo.org/records/24651107)
 
-[ORCID Researcher Profile](https://orcid.org/0009-0001-5765-7463)
+---
+
+### Researcher Profile
+
+[ORCID — 0009-0001-5765-7463](https://orcid.org/0009-0001-5765-7463)
+
+Research combines human-led investigation, AI-assisted development, archival analysis, and targeted engineering verification.
+
+Both publications are preprints and have not been peer-reviewed.
+
+---
+
 
 ---
 
